@@ -1,0 +1,12 @@
+{
+  "name": "Saverbot",
+  "short_name": "Saverbot",
+  "description": "Скачивай видео из YouTube, TikTok, VK и ещё 1 500 сервисов прямо в Max.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
